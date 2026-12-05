@@ -8,7 +8,7 @@
 
 Arcade de disparos vertical para uno o dos jugadores simultáneos, desarrollado en Python con Pygame CE por **Tony C. Ware**. Música original de **FutureDark**.
 
-**V1.0.1 · 5 de diciembre de 2026**
+**V1.0.1 · 5 de diciembre de 2026 · Única versión oficial aprobada / Only approved official version**
 
 ## Descargas oficiales
 
@@ -24,6 +24,12 @@ Arcade de disparos vertical para uno o dos jugadores simultáneos, desarrollado 
 - **AppImage:** concede permiso de ejecución (`chmod +x Zero_Vortex_V1.0.1_x86_64.AppImage`) y ejecútalo.
 - **ZIP Linux:** extrae la carpeta completa y ejecuta `Zero_Vortex`, conservando `_internal` a su lado.
 - **Windows:** ejecuta el EXE. La distribución incluye su runtime; no necesita instalar Python. Pendiente de comprobación en Windows nativo.
+
+## Material oficial / Official extras
+
+- [Atlas oficial bilingüe / Official bilingual arcade atlas (PDF)](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/ZERO_VORTEX_Atlas_Oficial_V1.0.1_ES_EN.pdf)
+- [Sheet de diseño industrial HD / HD industrial design sheet (ZIP)](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/ZERO_VORTEX_SHEET_INDUSTRIAL_HD.zip)
+- [Carátula oficial JANUS / Official JANUS cover (PNG)](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/ZERO_VORTEX_CARATULA_JANUS.png)
 
 ## Historia / Story
 
