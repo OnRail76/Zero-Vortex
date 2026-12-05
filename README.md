@@ -25,11 +25,33 @@ Arcade de disparos vertical para uno o dos jugadores simultáneos, desarrollado 
 - **ZIP Linux:** extrae la carpeta completa y ejecuta `Zero_Vortex`, conservando `_internal` a su lado.
 - **Windows:** ejecuta el EXE. La distribución incluye su runtime; no necesita instalar Python. Pendiente de comprobación en Windows nativo.
 
-## Historia
+## Historia / Story
 
-JUNO es un ordenador que quiere vivir. Sus ejércitos han ocupado el territorio humano y su maquinaria transforma el mundo en una extensión de su voluntad. El V0 debe atravesar sus defensas y lanzar el asalto definitivo.
+### Español
 
-[Leer la historia completa de presentación (sin spoilers)](HISTORIA.md).
+**1986. El futuro.**
+
+JANUS, la supercomputadora que controla la Iniciativa de Defensa Espacial, ha enloquecido.
+
+Mientras agentes encubiertos y ejércitos de todo el mundo intentan detenerla, la rebelión de las máquinas ya ha comenzado. El destino de la humanidad queda en manos de los prototipos del interceptor Vórtice Cero, la última esperanza frente al avance de las fuerzas de JANUS.
+
+Tú eres uno de sus pilotos. No hay tiempo que perder.
+
+**Tu misión está clara: ¡DESTRUYE EL EJÉRCITO DE JANUS!**
+
+### English
+
+**1986. The future.**
+
+JANUS, the supercomputer in control of the Space Defense Initiative, has gone mad.
+
+As covert agents and armed forces around the world race to stop it, the uprising of the machines has already begun. The fate of humanity now rests in the hands of the prototype Zero Vortex interceptors, the last hope against the advancing forces of JANUS.
+
+You are one of their pilots. There is no time to lose.
+
+**Your mission is clear: DESTROY THE ARMY OF JANUS!**
+
+[Historia / Story](HISTORIA.md)
 
 ## Características
 
