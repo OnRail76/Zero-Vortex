@@ -1,5 +1,9 @@
 # ZERO VORTEX
 
+<p align="center">
+  <img src="artwork/zero-vortex-cover.png" alt="Carátula oficial de ZERO VORTEX" width="540">
+</p>
+
 **THE FINAL ASSAULT BEGINS!**
 
 Arcade de disparos vertical para uno o dos jugadores simultáneos, desarrollado en Python con Pygame CE por **Tony C. Ware**. Música original de **FutureDark**.
