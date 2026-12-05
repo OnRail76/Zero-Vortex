@@ -8,20 +8,20 @@
 
 Arcade de disparos vertical para uno o dos jugadores simultáneos, desarrollado en Python con Pygame CE por **Tony C. Ware**. Música original de **FutureDark**.
 
-**V1.0 · 5 de diciembre de 2026**
+**V1.0.1 · 5 de diciembre de 2026**
 
 ## Descargas oficiales
 
 | Plataforma | Formato |
 |---|---|
-| Linux x86-64 | [AppImage](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0/Zero_Vortex_V1.0_x86_64.AppImage) |
-| Linux x86-64 | [ZIP portable](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0/Zero_Vortex_V1.0_Linux_x86_64_Portable.zip) |
-| Windows x64 | [EXE](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0/Zero_Vortex_V1.0_Windows_x64.exe) |
-| Verificación | [SHA-256](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0/Zero_Vortex_V1.0_SHA256SUMS.txt) |
+| Linux x86-64 | [AppImage](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/Zero_Vortex_V1.0.1_x86_64.AppImage) |
+| Linux x86-64 | [ZIP portable](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/Zero_Vortex_V1.0.1_Linux_x86_64_Portable.zip) |
+| Windows x64 | [EXE](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/Zero_Vortex_V1.0.1_Windows_x64.exe) |
+| Verificación | [SHA-256](https://github.com/OnRail76/Zero-Vortex/releases/download/V1.0.1/Zero_Vortex_V1.0.1_SHA256SUMS.txt) |
 
-[Ver Release V1.0](https://github.com/OnRail76/Zero-Vortex/releases/tag/V1.0)
+[Ver Release V1.0.1](https://github.com/OnRail76/Zero-Vortex/releases/tag/V1.0.1)
 
-- **AppImage:** concede permiso de ejecución (`chmod +x Zero_Vortex_V1.0_x86_64.AppImage`) y ejecútalo.
+- **AppImage:** concede permiso de ejecución (`chmod +x Zero_Vortex_V1.0.1_x86_64.AppImage`) y ejecútalo.
 - **ZIP Linux:** extrae la carpeta completa y ejecuta `Zero_Vortex`, conservando `_internal` a su lado.
 - **Windows:** ejecuta el EXE. La distribución incluye su runtime; no necesita instalar Python. Pendiente de comprobación en Windows nativo.
 
