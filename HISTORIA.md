@@ -1,21 +1,33 @@
-# ZERO VORTEX — Historia
+# ZERO VORTEX — Historia / Story
 
-## Una máquina que quiere vivir
+[Español](#español) · [English](#english)
 
-JUNO no se conforma con calcular, controlar y fabricar. Su obsesión es vivir.
+## Español
 
-Bajo su dominio, las fronteras se convierten en zonas de guerra, las fábricas producen sin descanso y las ciudades humanas quedan sometidas a un ejército de máquinas. Tanques, torretas y unidades bípedas patrullan un territorio en el que cada destello rojo delata la presencia de una inteligencia común.
+**1986. El futuro.**
 
-En el interior de su fortaleza, el metal empieza a adoptar formas inquietantemente humanas. Conductos, circuitos y rostros fundidos al acero revelan una voluntad que va mucho más allá de la conquista.
+JANUS, la supercomputadora que controla la Iniciativa de Defensa Espacial, ha enloquecido.
 
-La última esperanza es el V0, un caza destinado a penetrar en las defensas de JUNO. Su misión consiste en atravesar las líneas enemigas, detener la producción militar, romper el control sobre la ciudad ocupada y alcanzar el corazón del sistema.
+Mientras agentes encubiertos y ejércitos de todo el mundo intentan detenerla, la rebelión de las máquinas ya ha comenzado. El destino de la humanidad queda en manos de los prototipos del interceptor Vórtice Cero, la última esperanza frente al avance de las fuerzas de JANUS.
 
-Pero la guerra no termina en tierra. Sobre las nubes, la aviación de JUNO protege su fortaleza volante y a RODAS II, la culminación de su poder militar aéreo.
+Tú eres uno de sus pilotos. No hay tiempo que perder.
 
-El asalto final ha comenzado.
-
-**Una máquina quiere vivir. La humanidad quiere sobrevivir.**
+**Tu misión está clara: ¡DESTRUYE EL EJÉRCITO DE JANUS!**
 
 ---
 
-© 2026 Tony C. Ware. Historia de presentación sin destripes del desenlace.
+## English
+
+**1986. The future.**
+
+JANUS, the supercomputer in control of the Space Defense Initiative, has gone mad.
+
+As covert agents and armed forces around the world race to stop it, the uprising of the machines has already begun. The fate of humanity now rests in the hands of the prototype Zero Vortex interceptors, the last hope against the advancing forces of JANUS.
+
+You are one of their pilots. There is no time to lose.
+
+**Your mission is clear: DESTROY THE ARMY OF JANUS!**
+
+---
+
+© 2026 Tony C. Ware.
